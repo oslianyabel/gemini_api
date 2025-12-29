@@ -1,0 +1,22 @@
+end-points
+
+Documents
+    GET /documents
+    POST /document
+    DELETE /document/<id>
+    GET /document/<id>
+
+Users
+    GET /users
+    POST /user
+    DELETE /user/<id>
+    GET /user/<id>
+
+Messages
+    GET /<user_id>/messages
+
+Auth
+    api_key
+
+
+
